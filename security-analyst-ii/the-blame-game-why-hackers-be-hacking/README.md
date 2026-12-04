@@ -9,6 +9,6 @@ Di module ini kita bakal kenalan sama 4 kategori threat actor yang dipakai profe
 `threat-intelligence` `threat-actor` `attribution`
 
 ## Daftar Section
-- [ ] [Section 1: Meet the Suspects](./section-1-meet-the-suspects/README.md) — 9 question, in-progress
-- [ ] [Section 2: Know Your Enemy](./section-2-know-your-enemy/README.md) — 3 question
-- [ ] [Section 3: The Lineup](./section-3-the-lineup/README.md) — 6 question
+- [x] [Section 1: Meet the Suspects](./section-1-meet-the-suspects/README.md) — 9 question, done
+- [x] [Section 2: Know Your Enemy](./section-2-know-your-enemy/README.md) — 3 question, done
+- [x] [Section 3: The Lineup](./section-3-the-lineup/README.md) — 6 question, done
