@@ -2,7 +2,7 @@
 
 - Tanggal mulai: 
 - Role: -
-- Status: not-started (0/3 question)
+- Status: done (3/3 question)
 
 ## Narasi
 Lanjutan Section 1 — ngelihat kenapa batas antar kategori threat actor sering blur di praktik nyata.
@@ -11,6 +11,6 @@ Lanjutan Section 1 — ngelihat kenapa batas antar kategori threat actor sering 
 Lihat [notes.md](./notes.md)
 
 ## Daftar question
-- [ ] Q1
-- [ ] Q2
-- [ ] Q3
+- [x] [Q1](./q1.md)
+- [x] [Q2](./q2.md)
+- [x] [Q3](./q3.md)
