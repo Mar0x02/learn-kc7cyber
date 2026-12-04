@@ -2,7 +2,7 @@
 
 - Tanggal mulai: 
 - Role: -
-- Status: not-started (0/6 question)
+- Status: done (6/6 question)
 
 ## Narasi
 Terapin framework kategori threat actor ke 5 grup nyata dari 2024-2025.
@@ -11,9 +11,9 @@ Terapin framework kategori threat actor ke 5 grup nyata dari 2024-2025.
 Lihat [notes.md](./notes.md)
 
 ## Daftar question
-- [ ] Q1
-- [ ] Q2
-- [ ] Q3
-- [ ] Q4
-- [ ] Q5
-- [ ] Q6
+- [x] [Q1](./q1.md)
+- [x] [Q2](./q2.md)
+- [x] [Q3](./q3.md)
+- [x] [Q4](./q4.md)
+- [x] [Q5](./q5.md)
+- [x] [Q6](./q6.md)
