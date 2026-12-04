@@ -2,7 +2,7 @@
 
 - Tanggal mulai: 2026-12-03
 - Role: -
-- Status: in-progress (0/9 question)
+- Status: done (9/9 question)
 
 ## Narasi
 Kenalan sama 4 kategori threat actor yang dipakai profesional security buat kategorisasi pelaku serangan.
@@ -11,12 +11,12 @@ Kenalan sama 4 kategori threat actor yang dipakai profesional security buat kate
 Lihat [notes.md](./notes.md)
 
 ## Daftar question
-- [ ] Q1
-- [ ] Q2
-- [ ] Q3
-- [ ] Q4
-- [ ] Q5
-- [ ] Q6
-- [ ] Q7
-- [ ] Q8
-- [ ] Q9
+- [x] [Q1](./q1.md)
+- [x] [Q2](./q2.md)
+- [x] [Q3](./q3.md)
+- [x] [Q4](./q4.md)
+- [x] [Q5](./q5.md)
+- [x] [Q6](./q6.md)
+- [x] [Q7](./q7.md)
+- [x] [Q8](./q8.md)
+- [x] [Q9](./q9.md)
