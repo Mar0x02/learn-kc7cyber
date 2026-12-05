@@ -8,7 +8,7 @@
 Hari pertama jadi IT Administrator di Cat Sanctuary, dan semuanya berantakan. Mulai ngikutin jejak Jamie buat ngerti gimana network di tempat ini sebenernya jalan.
 
 ## Tables yang dipakai
-Lihat [notes.md](./notes.md)
+Lihat [README game ini](../README.md#tables-yang-dipakai) (schema berlaku buat seluruh game)
 
 ## Daftar question
 - [ ] Q1

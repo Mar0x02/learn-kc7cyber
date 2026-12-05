@@ -8,7 +8,7 @@
 <isi pas mulai section ini>
 
 ## Tables yang dipakai
-Lihat [notes.md](./notes.md)
+Lihat [README game ini](../README.md#tables-yang-dipakai) (schema berlaku buat seluruh game)
 
 ## Daftar question
 - [ ] Q1
