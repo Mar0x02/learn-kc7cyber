@@ -5,8 +5,8 @@ Sebagai Security Analyst II, kita mulai pakai dataset dan tools eksternal buat l
 
 ## Daftar Lab
 Total 6 lab di track ini:
-- [ ] [Lab 1: The Blame Game: Why hackers be hacking](./the-blame-game-why-hackers-be-hacking/README.md) — 3 section, in-progress
-- [ ] Lab 2
+- [x] [Lab 1: The Blame Game: Why hackers be hacking](./the-blame-game-why-hackers-be-hacking/README.md) — 3 section, done
+- [ ] [Lab 2: Whiskermania: An Intro to Network Concepts](./whiskermania-an-intro-to-network-concepts/README.md) — 4 section, in-progress
 - [ ] Lab 3
 - [ ] Lab 4
 - [ ] Lab 5
