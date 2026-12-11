@@ -29,7 +29,7 @@ Berlaku buat seluruh section di game ini (16 table):
 - `WebAppFirewall` (7) — `timestamp`, `method`, `src_ip`, `user_agent`, `url`, `referrer`, `status_code`
 
 ## Daftar Section
-- [ ] [Section 1: Welcome to the Chaos](./section-1-welcome-to-the-chaos/README.md) — 3 question, in-progress
-- [ ] [Section 2: The Network Map](./section-2-the-network-map/README.md) — 19 question, belum mulai
+- [x] [Section 1: Welcome to the Chaos](./section-1-welcome-to-the-chaos/README.md) — 3 question, done
+- [x] [Section 2: The Network Map](./section-2-the-network-map/README.md) — 19 question, done
 - [ ] [Section 3: Following the Trail](./section-3-following-the-trail/README.md) — 26 question, belum mulai
-- [ ] [Section 4: The Picture Emerges](./section-4-the-picture-emerges/README.md) — 33 question, belum mulai
+- [x] [Section 4: The Picture Emerges](./section-4-the-picture-emerges/README.md) — 33 question, done
